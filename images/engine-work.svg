@@ -6,4 +6,8 @@
   <path d="M860 350H750" stroke="#FFC107" stroke-width="18" stroke-linecap="round"/>
   <circle cx="370" cy="350" r="54" stroke="#F5F5F5" stroke-width="10"/>
   <circle cx="630" cy="350" r="54" stroke="#F5F5F5" stroke-width="10"/>
+<<<<<<< HEAD
 </svg>
+=======
+</svg>
+>>>>>>> 90f3591832af16f8d99717c01ec6030f815d1d0f

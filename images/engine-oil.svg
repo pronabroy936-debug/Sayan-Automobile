@@ -3,4 +3,8 @@
   <rect x="350" y="140" width="300" height="420" rx="36" fill="#1B1B1B" stroke="#FFC107" stroke-width="10"/>
   <rect x="410" y="90" width="180" height="90" rx="20" fill="#FF0000"/>
   <path d="M500 250C560 313 598 370 598 422C598 475.019 555.019 518 502 518C448.981 518 406 475.019 406 422C406 370 444 313 500 250Z" fill="#FF0000" fill-opacity="0.4"/>
+<<<<<<< HEAD
 </svg>
+=======
+</svg>
+>>>>>>> 90f3591832af16f8d99717c01ec6030f815d1d0f

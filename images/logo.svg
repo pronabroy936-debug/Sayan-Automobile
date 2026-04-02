@@ -7,4 +7,8 @@
   <circle cx="161" cy="165" r="22" stroke="#F5F5F5" stroke-width="10"/>
   <path d="M96 119L126 90L157 91" stroke="#F5F5F5" stroke-width="10" stroke-linecap="round"/>
   <path d="M58 63H111" stroke="#FF0000" stroke-width="12" stroke-linecap="round"/>
+<<<<<<< HEAD
 </svg>
+=======
+</svg>
+>>>>>>> 90f3591832af16f8d99717c01ec6030f815d1d0f
