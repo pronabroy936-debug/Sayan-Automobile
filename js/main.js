@@ -63,8 +63,5 @@ function setActiveNav() {
       link.classList.add("active");
     }
   });
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> 90f3591832af16f8d99717c01ec6030f815d1d0f
+
